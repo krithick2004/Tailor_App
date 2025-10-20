@@ -1,0 +1,33 @@
+name: tailor_shop
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & State Management
+  provider:
+  table_calendar:
+  fl_chart:
+  intl:
+
+  # Firebase Packages
+  firebase_core:
+  firebase_auth:
+  cloud_firestore:
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints:
+
+flutter:
+  uses-material-design: true
